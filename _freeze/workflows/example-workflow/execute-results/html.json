@@ -1,0 +1,15 @@
+{
+  "hash": "a745e26a75b9953aed3e752e670c8cb3",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Example Bioinformatic Workflow\"\n---\n\n## Overview\n\nThis page demonstrates loading pre-computed results from the `targets` pipeline without re-running heavy computations during website builds.\n\n\n::: {.cell original.code='[\"library(targets)\",\"summary_table <- tar_read(summary_stats)\",\"knitr::kable(summary_table)\"]'}\n\n```{.r .cell-code}\nlibrary(targets)\nsummary_table <- tar_read(summary_stats)\nknitr::kable(summary_table)\n```\n\n::: {.cell-output-display}\n\n\n|metric         |    value|\n|:--------------|--------:|\n|Total Reads    | 1.25e+06|\n|GC Content (%) | 4.82e+01|\n|Contigs > 1kb  | 3.42e+02|\n\n\n:::\n:::\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

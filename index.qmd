@@ -1,0 +1,5 @@
+---
+title: "Project Overview"
+---
+
+Welcome to the reproducible bioinformatics companion website for our publication. Use the **Workflows** menu above to explore our analysis pipelines, or see **Team SOPs** for instructions on contributing to this repository.

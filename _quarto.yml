@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: _site
+  execute-dir: project
+
+execute:
+  freeze: auto
+
+website:
+  title: "Reproducible Bioinformatics Workflows"
+  repo-url: https://github.com/luceylab/trepo-q2/
+  repo-actions: [edit, issue]
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - text: "Workflows"
+        menu:
+          - workflows/example-workflow.qmd
+      - text: "Team SOPs"
+        menu:
+          - guides/setup-guidebook.qmd
+          - guides/daily-workflow-sop.qmd
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    code-fold: show

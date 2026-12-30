@@ -1,0 +1,42 @@
+# --- R & RStudio ---
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# --- renv (Ignore installed packages, keep lockfile & activation scripts) ---
+renv/library/
+renv/local/
+renv/cellar/
+renv/lock/
+renv/python/
+renv/staging/
+
+# --- targets Pipeline Cache ---
+_targets/
+
+# --- Quarto Build Output (Keep _freeze/ committed!) ---
+/.quarto/
+/_site/
+
+# --- External Bioinformatics Data (Hosted on Figshare) ---
+data/*
+!data/README.md
+# --- These are project specific files, modify as needed ---
+*.fasta
+*.fa
+*.fastq
+*.fq
+*.fastq.gz
+*.fq.gz
+*.bam
+*.sam
+*.vcf
+*.vcf.gz
+
+# --- OS Junk ---
+.DS_Store
+Thumbs.db
+
+**/*.quarto_ipynb
