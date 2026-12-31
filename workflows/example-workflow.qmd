@@ -11,3 +11,10 @@ library(targets)
 summary_table <- tar_read(summary_stats)
 knitr::kable(summary_table)
 ```
+## PR Preview Test
+
+This section was added via a test Pull Request.
+
+## PR Preview Test
+
+This section was added via a test Pull Request.
