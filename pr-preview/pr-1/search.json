@@ -1,0 +1,37 @@
+[
+  {
+    "objectID": "workflows/example-workflow.html",
+    "href": "workflows/example-workflow.html",
+    "title": "Example Bioinformatic Workflow",
+    "section": "",
+    "text": "This page demonstrates loading pre-computed results from the targets pipeline without re-running heavy computations during website builds.\n\n\nCode\nlibrary(targets)\nsummary_table &lt;- tar_read(summary_stats)\nknitr::kable(summary_table)\n\n\n\n\n\nmetric\nvalue\n\n\n\n\nTotal Reads\n1.25e+06\n\n\nGC Content (%)\n4.82e+01\n\n\nContigs &gt; 1kb\n3.42e+02"
+  },
+  {
+    "objectID": "workflows/example-workflow.html#overview",
+    "href": "workflows/example-workflow.html#overview",
+    "title": "Example Bioinformatic Workflow",
+    "section": "",
+    "text": "This page demonstrates loading pre-computed results from the targets pipeline without re-running heavy computations during website builds.\n\n\nCode\nlibrary(targets)\nsummary_table &lt;- tar_read(summary_stats)\nknitr::kable(summary_table)\n\n\n\n\n\nmetric\nvalue\n\n\n\n\nTotal Reads\n1.25e+06\n\n\nGC Content (%)\n4.82e+01\n\n\nContigs &gt; 1kb\n3.42e+02"
+  },
+  {
+    "objectID": "workflows/example-workflow.html#pr-preview-test",
+    "href": "workflows/example-workflow.html#pr-preview-test",
+    "title": "Example Bioinformatic Workflow",
+    "section": "PR Preview Test",
+    "text": "PR Preview Test\nThis section was added via a test Pull Request."
+  },
+  {
+    "objectID": "workflows/example-workflow.html#pr-preview-test-1",
+    "href": "workflows/example-workflow.html#pr-preview-test-1",
+    "title": "Example Bioinformatic Workflow",
+    "section": "PR Preview Test",
+    "text": "PR Preview Test\nThis section was added via a test Pull Request."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Project Overview",
+    "section": "",
+    "text": "Welcome to the reproducible bioinformatics companion website for our publication. Use the Workflows menu above to explore our analysis pipelines, or see Team SOPs for instructions on contributing to this repository."
+  }
+]
